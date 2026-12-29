@@ -1,45 +1,66 @@
 <div align="center">
 
-![Francis Francis Mwaseba — Software and AI/ML Developer](assets/banner.svg)
+![Francis Francis Mwaseba — Backend development, Applied AI and Data](assets/banner.svg)
 
-**Founder, PerodeAI · Computer Science student · Mbeya, Tanzania**
+**Founder, PerodeAI · Computer Science undergraduate · Mbeya, Tanzania**
 
-[GitHub](https://github.com/mwaceber) · Open to engineering roles, internships and collaborations
+[GitHub](https://github.com/mwaceber) · Open to engineering roles, internships and research collaborations
 
 </div>
 
-## `01 / whoami`
+## 01 / About me
 
-I build software and explore applied machine learning, focusing on reliable backend systems, data engineering and practical business problems. I am developing PerodeAI while pursuing a BSc in Computer Science (expected 2028).
+I am a software developer and Computer Science undergraduate (expected graduation 2028), building reliable backend systems and developing expertise in applied machine learning and data engineering. My work focuses on turning real business problems into useful software, with an emphasis on security, data integrity and reproducibility.
 
 > Complexity in backend structure. Simplicity for users.
 
-## `02 / engineering stack`
+## 02 / Engineering toolkit
 
-![Python](https://img.shields.io/badge/Python-0d2538?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-0d2538) ![Django](https://img.shields.io/badge/Django-0d2538?logo=django) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d2538?logo=postgresql) ![Docker](https://img.shields.io/badge/Docker-0d2538?logo=docker) ![Linux](https://img.shields.io/badge/Linux-0d2538?logo=linux) ![Git](https://img.shields.io/badge/Git-0d2538?logo=git)
+![Python](https://img.shields.io/badge/Python-103b40?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-103b40) ![Django](https://img.shields.io/badge/Django-103b40?logo=django) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-103b40?logo=postgresql) ![Docker](https://img.shields.io/badge/Docker-103b40?logo=docker) ![Linux](https://img.shields.io/badge/Linux-103b40?logo=linux) ![Git](https://img.shields.io/badge/Git-103b40?logo=git)
 
-**Working with:** Python, SQL, Django REST Framework, PostgreSQL, Docker, Git, Linux and automated testing.
-
-**Learning and exploring:** Machine learning, MLOps, data pipelines, LLMs, RAG and application security.
-
-## `03 / selected projects`
-
-| Project | Engineering focus |
+| Area | Focus |
 | --- | --- |
-| [PerodeAI Commerce](https://github.com/mwaceber/perodeai-commerce) | Multi-tenant commerce infrastructure, inventory, sales and transaction integrity. In development. |
-| [Paco Preds](https://github.com/mwaceber/paco-preds) | Football data engineering and predictive analytics project. |
-| [PAPO](https://github.com/mwaceber/papo-demo) | Sports media and verified publishing platform concept; demo. |
-| [MineOps](https://github.com/mwaceber/mineops-demo) | Mining operations intelligence concept; demo. |
-| MUST Campus Navigation | University team project exploring Wi-Fi fingerprinting, indoor positioning and graph routing. |
+| Backend | Python, Django, REST APIs |
+| Data | SQL, PostgreSQL, relational modeling |
+| Engineering | Docker, Linux, Git, automated testing |
+| Developing expertise | ML, MLOps, data pipelines, LLMs, RAG, application security |
 
-## `04 / engineering principles`
+## 03 / Featured engineering projects
 
-- Secure architecture and explicit authorization boundaries.
+### [PerodeAI Commerce](https://github.com/mwaceber/perodeai-commerce)
+**Founder / developer · In development**
+
+Commerce operating platform for businesses, with a focus on multi-tenant architecture, inventory, sales, transactional integrity and business intelligence.
+
+### [Paco Preds](https://github.com/mwaceber/paco-preds)
+**Football forecasting and data engineering · Local research application**
+
+Historical football data, probabilistic forecasts, chronological model validation, calibration and a read-only API. The repository documents an archive of 34,878 fixtures and seven research schemas; these are documented project figures, not independently audited metrics.
+
+[Project documentation and screenshot](https://github.com/mwaceber/paco-preds#readme)
+
+### [PAPO](https://github.com/mwaceber/papo-demo) · [MineOps](https://github.com/mwaceber/mineops-demo)
+
+| PAPO | MineOps |
+| --- | --- |
+| Sports media and verified publishing concept | Mining operations and performance intelligence concept |
+| [Static prototype](https://github.com/mwaceber/papo-demo) | [Static prototype](https://github.com/mwaceber/mineops-demo) |
+
+Both are portfolio demonstrations using fictional data, not production services.
+
+### MUST Campus Navigation
+**University team project · ML engineering focus**
+
+Exploring Wi-Fi fingerprinting, indoor positioning and graph-based routing.
+
+## 04 / Engineering principles
+
+- Explicit authorization boundaries and secure architecture.
 - Reliable data models and transactional integrity.
-- Reproducible development environments and automated testing.
-- Clear documentation and measurable outcomes.
+- Reproducible environments, testing and clear documentation.
+- Evidence-based model evaluation and measurable outcomes.
 
-## `05 / github activity`
+## 05 / GitHub activity
 
 <div align="center">
 
@@ -47,12 +68,14 @@ I build software and explore applied machine learning, focusing on reliable back
 
 [![Contribution streak](https://streak-stats.demolab.com?user=mwaceber&theme=github-dark-blue&hide_border=true)](https://github.com/mwaceber)
 
+[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mwaceber&theme=github-compact&hide_border=true)](https://github.com/mwaceber)
+
 </div>
 
-[View native contribution history](https://github.com/mwaceber)
+[Native GitHub contribution history](https://github.com/mwaceber) · Statistics cards are provided by external services.
 
-## `06 / connect`
+## 06 / Connect
 
-I welcome conversations about backend engineering, applied AI, data engineering and building useful technology for African businesses and beyond.
+Interested in backend engineering, applied AI, data engineering and building useful technology for African businesses and beyond.
 
-[GitHub profile](https://github.com/mwaceber)
+[Explore my repositories](https://github.com/mwaceber?tab=repositories)
